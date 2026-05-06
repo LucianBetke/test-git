@@ -4,7 +4,7 @@
 
 void begruessungAusgeben()
 {
-    std::cout << "Hallo Gott, Git-Training mit eigenem Include laeuft. neuer stand" << std::endl;
+    std::cout << "Lucian, Git-Training mit eigenem Include laeuft. neuer stand" << std::endl;
 }
 
 int addieren(int x, int y)
